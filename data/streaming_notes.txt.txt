@@ -1,0 +1,315 @@
+DAY 2: Streaming Prediction, Model Comparison, and Monitoring
+
+Objective:
+The goal of Day 2 was to extend the baseline fraud detection model to
+support streaming-style batch prediction, evaluate model behavior
+over time, and monitor performance stability using rolling metrics.
+
+This simulates a real-world production environment where data arrives
+continuously in batches rather than all at once.
+
+--------------------------------------------------
+
+1. Batch-wise Prediction Setup
+
+A reusable prediction module (predictor.py) was created to:
+- Load trained models once
+- Accept incoming data batches as DataFrames
+- Return class predictions and prediction probabilities
+
+This abstraction allows any streamed batch of data to be evaluated
+without retraining or reloading models repeatedly.
+
+--------------------------------------------------
+
+2. Streaming Batch Simulation
+
+Since the dataset is offline, a streaming environment was simulated
+by splitting the dataset into fixed-size batches (5,000 records per batch).
+
+For each batch:
+- Predictions were generated
+- Accuracy, precision, and recall were calculated
+- Metrics were logged with timestamps
+
+This process was applied to:
+- Baseline Logistic Regression model
+- Improved Logistic Regression model (scaled + class-weighted)
+
+Results were saved to:
+evaluation/stream_comparison_metrics.csv
+
+--------------------------------------------------
+
+3. Baseline vs Improved Model Behavior
+
+Baseline Model:
+- Very high accuracy and precision
+- Recall varied significantly across batches
+- In some batches, recall dropped to zero (fraud missed completely)
+
+Improved Model:
+- Slightly lower accuracy
+- Much lower precision (more false positives)
+- Consistently high recall across most batches
+- More stable behavior over time
+
+This demonstrates the trade-off between precision and recall and
+highlights why recall is prioritized in fraud detection systems.
+
+--------------------------------------------------
+
+4. Rolling Recall Monitoring and Alerting
+
+To reduce noise caused by small fraud counts in individual batches,
+rolling recall was computed over a window of recent batches.
+
+Key components:
+- Batch recall calculation
+- Rolling average recall (window size = 5)
+- Alert triggered if rolling recall drops below a defined threshold
+
+This monitoring mechanism enables early detection of performance
+degradation in a streaming environment.
+
+--------------------------------------------------
+
+5. Key Outcomes
+
+- Batch-wise prediction works without crashes
+- Metrics remain stable across time
+- Improved model demonstrates higher recall consistency
+- Rolling metrics successfully smooth batch-level noise
+- Alerting logic functions correctly
+
+--------------------------------------------------
+
+Conclusion:
+
+Day 2 successfully transformed the system from a static ML pipeline
+into a streaming-capable fraud detection framework with real-time
+evaluation and monitoring. This setup closely reflects real-world
+deployment scenarios in financial fraud detection systems.
+
+DAY 3: Drift Injection, Detection, and Logging
+
+Objective:
+The goal of Day 3 was to enhance the streaming fraud detection system by introducing data drift simulation, detecting distribution shifts using model confidence monitoring, and logging drift events automatically.
+
+This simulates real-world production environments where data distributions change over time and model behavior must be continuously monitored.
+
+Drift Injection Mechanism
+
+A drift injection module was implemented to simulate distribution shift after a defined batch threshold (Batch 10).
+
+Purpose:
+
+Mimic real-world data shifts
+
+Stress-test monitoring system
+
+Evaluate model robustness under changing conditions
+
+Drift was applied to feature values before prediction, ensuring that:
+
+Early batches remain clean (baseline phase)
+
+Later batches reflect distribution changes
+
+Confidence-Based Drift Detection
+
+Drift detection was based on model confidence statistics rather than performance metrics.
+
+Process:
+
+Baseline confidence established using Batch 0
+
+For each new batch, average confidence was computed
+
+Drift score calculated as:
+
+drift_score = |baseline_confidence - current_confidence|
+
+If drift_score exceeded the internal threshold:
+drift_flag = True
+
+This allows early detection of distribution shifts before severe performance degradation occurs.
+
+Drift Logging System
+
+When drift is detected (Batch ≥ 10), the system logs:
+
+Timestamp
+
+Batch ID
+
+Drift Score
+
+Stored in:
+
+logs/drift.log
+
+This ensures:
+
+Historical traceability
+
+Auditability
+
+Production-style monitoring behavior
+
+Observed Behavior
+
+No drift detected in early clean batches
+
+Drift consistently detected after injection phase
+
+Drift scores remained stable across affected batches
+
+Detection worked independently of accuracy changes
+
+This confirms proper separation between distribution monitoring and performance monitoring.
+
+Key Outcomes
+
+Drift injection successfully simulated real-world shift
+
+Confidence-based detection worked reliably
+
+Drift events persisted to log file
+
+Monitoring system now detects data distribution changes automatically
+
+Conclusion:
+
+Day 3 transformed the system from performance monitoring only into a drift-aware streaming ML system capable of detecting real-time distribution shifts in production-style environments.
+
+
+DAY 4: Impact Scoring and Intelligent Action Decision
+
+Objective:
+The goal of Day 4 was to make the system impact-aware rather than drift-reactive.
+
+Instead of reacting to every detected drift signal, the system now evaluates whether the detected drift is actually harming model performance.
+
+This prevents unnecessary retraining or intervention.
+
+Performance Drop Metric
+
+Baseline accuracy was captured from Batch 0.
+
+For each subsequent batch:
+
+performance_drop = baseline_accuracy - current_accuracy
+
+This quantifies how much model performance has degraded relative to clean data.
+
+Metrics were stored in:
+
+evaluation/impact_metrics.csv
+
+Columns:
+
+batch_id
+
+accuracy
+
+performance_drop
+
+Impact Score Calculation
+
+To determine severity, drift magnitude and performance degradation were combined:
+
+impact_score = drift_score × performance_drop
+
+This ensures:
+
+Minor drift without degradation → Low impact
+
+Significant degradation → Higher impact
+
+The system now evaluates real business impact rather than just statistical shift.
+
+Action Decision Rule
+
+A threshold-based rule was implemented:
+
+if impact_score > 0.05
+action_required = True
+else
+action_required = False
+
+This prevents overreaction to minor fluctuations and enables controlled intervention.
+
+Impact Module Implementation
+
+A dedicated module was created:
+
+healing/impact_analyzer.py
+
+This module:
+
+Encapsulates impact calculation
+
+Returns impact_score
+
+Returns action_required flag
+
+This keeps decision logic modular and production-ready.
+
+Enhanced Drift Logging
+
+Drift logs now include:
+
+Drift Score
+
+Performance Drop
+
+Impact Score
+
+Action Required flag
+
+Example:
+
+Batch: 10 | Drift Score: 0.0032 | Performance Drop: 0.0010 | Impact Score: 0.000003 | Action Required: False
+
+This provides full traceability of system decisions.
+
+Observed Behavior
+
+Drift detected consistently after injection
+
+Performance drop remained small
+
+Impact score stayed below threshold
+
+No unnecessary action triggered
+
+System correctly avoided overreaction.
+
+Key Outcomes
+
+Performance degradation quantified
+
+Drift severity measured
+
+Impact score computed per batch
+
+Intelligent decision logic implemented
+
+Minor drift does not trigger action
+
+Conclusion:
+
+Day 4 upgraded the system from a drift-aware pipeline to an impact-aware intelligent monitoring framework.
+
+The AutoHealML system now:
+
+Detects distribution shift
+
+Measures performance degradation
+
+Quantifies business impact
+
+Decides whether intervention is required
+
+This mirrors real-world ML monitoring systems used in financial fraud detection environments.

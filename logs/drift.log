@@ -1,0 +1,111 @@
+2026-03-03T19:23:08.278934 | Batch: 10 | Drift Score: 0.003197
+2026-03-03T19:23:08.321137 | Batch: 11 | Drift Score: 0.003632
+2026-03-03T19:23:08.362535 | Batch: 12 | Drift Score: 0.002529
+2026-03-03T19:23:08.402810 | Batch: 13 | Drift Score: 0.003463
+2026-03-03T19:23:08.443713 | Batch: 14 | Drift Score: 0.003245
+2026-03-03T19:23:08.483721 | Batch: 15 | Drift Score: 0.002054
+2026-03-03T19:23:08.524942 | Batch: 16 | Drift Score: 0.003116
+2026-03-03T19:23:08.564379 | Batch: 17 | Drift Score: 0.003643
+2026-03-03T19:23:08.606682 | Batch: 18 | Drift Score: 0.003686
+2026-03-03T19:23:08.648655 | Batch: 19 | Drift Score: 0.003560
+2026-03-03T19:23:08.687830 | Batch: 20 | Drift Score: 0.002952
+2026-03-03T19:23:08.729546 | Batch: 21 | Drift Score: 0.003326
+2026-03-03T19:23:08.770875 | Batch: 22 | Drift Score: 0.004136
+2026-03-03T19:23:08.812419 | Batch: 23 | Drift Score: 0.003843
+2026-03-03T19:23:08.853349 | Batch: 24 | Drift Score: 0.003270
+2026-03-03T19:23:08.892338 | Batch: 25 | Drift Score: 0.004182
+2026-03-03T19:23:08.931236 | Batch: 26 | Drift Score: 0.004385
+2026-03-03T19:23:08.970366 | Batch: 27 | Drift Score: 0.004275
+2026-03-03T19:23:09.051413 | Batch: 29 | Drift Score: 0.002652
+2026-03-03T19:23:09.137925 | Batch: 31 | Drift Score: 0.003308
+2026-03-03T19:23:09.183088 | Batch: 32 | Drift Score: 0.003115
+2026-03-03T19:23:09.225576 | Batch: 33 | Drift Score: 0.003827
+2026-03-03T19:23:09.265868 | Batch: 34 | Drift Score: 0.003959
+2026-03-03T19:23:09.307044 | Batch: 35 | Drift Score: 0.003897
+2026-03-03T19:23:09.347239 | Batch: 36 | Drift Score: 0.003961
+2026-03-03T19:23:09.388267 | Batch: 37 | Drift Score: 0.003370
+2026-03-03T19:23:09.427793 | Batch: 38 | Drift Score: 0.002739
+2026-03-03T19:23:09.467047 | Batch: 39 | Drift Score: 0.004173
+2026-03-03T19:23:09.506294 | Batch: 40 | Drift Score: 0.003222
+2026-03-03T19:23:09.546566 | Batch: 41 | Drift Score: 0.004182
+2026-03-03T19:23:09.584278 | Batch: 42 | Drift Score: 0.003828
+2026-03-03T19:23:09.623033 | Batch: 43 | Drift Score: 0.003549
+2026-03-03T19:23:09.663832 | Batch: 44 | Drift Score: 0.003036
+2026-03-03T19:23:09.704417 | Batch: 45 | Drift Score: 0.003255
+2026-03-03T19:23:09.750141 | Batch: 46 | Drift Score: 0.003178
+2026-03-03T19:23:09.798592 | Batch: 47 | Drift Score: 0.003229
+2026-03-03T19:23:09.838578 | Batch: 48 | Drift Score: 0.003111
+2026-03-03T19:23:09.883372 | Batch: 49 | Drift Score: 0.003480
+2026-03-03T19:23:09.924129 | Batch: 50 | Drift Score: 0.003295
+2026-03-03T19:23:09.966480 | Batch: 51 | Drift Score: 0.003829
+2026-03-03T19:23:10.007108 | Batch: 52 | Drift Score: 0.003476
+2026-03-03T19:23:10.051758 | Batch: 53 | Drift Score: 0.004411
+2026-03-03T19:23:10.094449 | Batch: 54 | Drift Score: 0.004398
+2026-03-03T19:23:10.137661 | Batch: 55 | Drift Score: 0.004400
+2026-03-03T19:32:26.677021 | Batch: 10 | Drift Score: 0.003201 | Performance Drop: 0.001000 | Impact Score: 0.000003 | Action Required: False
+2026-03-03T19:32:26.721309 | Batch: 11 | Drift Score: 0.003633 | Performance Drop: 0.001400 | Impact Score: 0.000005 | Action Required: False
+2026-03-03T19:32:26.765763 | Batch: 12 | Drift Score: 0.002532 | Performance Drop: 0.000200 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:26.809026 | Batch: 13 | Drift Score: 0.003474 | Performance Drop: 0.000600 | Impact Score: 0.000002 | Action Required: False
+2026-03-03T19:32:26.850717 | Batch: 14 | Drift Score: 0.003240 | Performance Drop: 0.000400 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:26.892987 | Batch: 15 | Drift Score: 0.002042 | Performance Drop: 0.000000 | Impact Score: 0.000000 | Action Required: False
+2026-03-03T19:32:26.934812 | Batch: 16 | Drift Score: 0.003107 | Performance Drop: 0.000000 | Impact Score: 0.000000 | Action Required: False
+2026-03-03T19:32:26.978944 | Batch: 17 | Drift Score: 0.003645 | Performance Drop: 0.000400 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:27.025449 | Batch: 18 | Drift Score: 0.003694 | Performance Drop: 0.000200 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:27.073089 | Batch: 19 | Drift Score: 0.003566 | Performance Drop: 0.000800 | Impact Score: 0.000003 | Action Required: False
+2026-03-03T19:32:27.116039 | Batch: 20 | Drift Score: 0.002952 | Performance Drop: 0.000400 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:27.159110 | Batch: 21 | Drift Score: 0.003331 | Performance Drop: 0.000200 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:27.201809 | Batch: 22 | Drift Score: 0.004137 | Performance Drop: 0.000000 | Impact Score: 0.000000 | Action Required: False
+2026-03-03T19:32:27.244977 | Batch: 23 | Drift Score: 0.003839 | Performance Drop: 0.000600 | Impact Score: 0.000002 | Action Required: False
+2026-03-03T19:32:27.290504 | Batch: 24 | Drift Score: 0.003276 | Performance Drop: 0.001400 | Impact Score: 0.000005 | Action Required: False
+2026-03-03T19:32:27.332923 | Batch: 25 | Drift Score: 0.004182 | Performance Drop: -0.000200 | Impact Score: -0.000001 | Action Required: False
+2026-03-03T19:32:27.377232 | Batch: 26 | Drift Score: 0.004385 | Performance Drop: -0.000200 | Impact Score: -0.000001 | Action Required: False
+2026-03-03T19:32:27.420527 | Batch: 27 | Drift Score: 0.004277 | Performance Drop: 0.000000 | Impact Score: 0.000000 | Action Required: False
+2026-03-03T19:32:27.499500 | Batch: 29 | Drift Score: 0.002630 | Performance Drop: 0.001400 | Impact Score: 0.000004 | Action Required: False
+2026-03-03T19:32:27.579653 | Batch: 31 | Drift Score: 0.003315 | Performance Drop: 0.000800 | Impact Score: 0.000003 | Action Required: False
+2026-03-03T19:32:27.618212 | Batch: 32 | Drift Score: 0.003121 | Performance Drop: 0.001200 | Impact Score: 0.000004 | Action Required: False
+2026-03-03T19:32:27.659125 | Batch: 33 | Drift Score: 0.003827 | Performance Drop: -0.000400 | Impact Score: -0.000002 | Action Required: False
+2026-03-03T19:32:27.700262 | Batch: 34 | Drift Score: 0.003957 | Performance Drop: -0.000400 | Impact Score: -0.000002 | Action Required: False
+2026-03-03T19:32:27.741560 | Batch: 35 | Drift Score: 0.003904 | Performance Drop: 0.000000 | Impact Score: 0.000000 | Action Required: False
+2026-03-03T19:32:27.783345 | Batch: 36 | Drift Score: 0.003953 | Performance Drop: 0.000800 | Impact Score: 0.000003 | Action Required: False
+2026-03-03T19:32:27.825157 | Batch: 37 | Drift Score: 0.003360 | Performance Drop: 0.000400 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:27.863967 | Batch: 38 | Drift Score: 0.002734 | Performance Drop: 0.000400 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:27.906525 | Batch: 39 | Drift Score: 0.004171 | Performance Drop: 0.000400 | Impact Score: 0.000002 | Action Required: False
+2026-03-03T19:32:27.947079 | Batch: 40 | Drift Score: 0.003229 | Performance Drop: 0.000600 | Impact Score: 0.000002 | Action Required: False
+2026-03-03T19:32:27.986204 | Batch: 41 | Drift Score: 0.004188 | Performance Drop: -0.000400 | Impact Score: -0.000002 | Action Required: False
+2026-03-03T19:32:28.025991 | Batch: 42 | Drift Score: 0.003826 | Performance Drop: 0.000200 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:28.066232 | Batch: 43 | Drift Score: 0.003546 | Performance Drop: 0.000600 | Impact Score: 0.000002 | Action Required: False
+2026-03-03T19:32:28.107648 | Batch: 44 | Drift Score: 0.003039 | Performance Drop: 0.000800 | Impact Score: 0.000002 | Action Required: False
+2026-03-03T19:32:28.146958 | Batch: 45 | Drift Score: 0.003258 | Performance Drop: 0.000600 | Impact Score: 0.000002 | Action Required: False
+2026-03-03T19:32:28.187525 | Batch: 46 | Drift Score: 0.003183 | Performance Drop: 0.000000 | Impact Score: 0.000000 | Action Required: False
+2026-03-03T19:32:28.229598 | Batch: 47 | Drift Score: 0.003221 | Performance Drop: 0.000400 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:28.270788 | Batch: 48 | Drift Score: 0.003109 | Performance Drop: 0.000200 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:28.312659 | Batch: 49 | Drift Score: 0.003483 | Performance Drop: 0.001000 | Impact Score: 0.000003 | Action Required: False
+2026-03-03T19:32:28.351806 | Batch: 50 | Drift Score: 0.003299 | Performance Drop: 0.000400 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:28.390258 | Batch: 51 | Drift Score: 0.003827 | Performance Drop: -0.000400 | Impact Score: -0.000002 | Action Required: False
+2026-03-03T19:32:28.427814 | Batch: 52 | Drift Score: 0.003477 | Performance Drop: 0.000600 | Impact Score: 0.000002 | Action Required: False
+2026-03-03T19:32:28.462774 | Batch: 53 | Drift Score: 0.004410 | Performance Drop: -0.000200 | Impact Score: -0.000001 | Action Required: False
+2026-03-03T19:32:28.506200 | Batch: 54 | Drift Score: 0.004397 | Performance Drop: 0.000200 | Impact Score: 0.000001 | Action Required: False
+2026-03-03T19:32:28.544612 | Batch: 55 | Drift Score: 0.004403 | Performance Drop: 0.000400 | Impact Score: 0.000002 | Action Required: False
+INFO:root:Model retrained due to severe drift
+INFO:root:Model retrained due to severe drift
+INFO:py4j.clientserver:Closing down clientserver connection
+INFO:py4j.clientserver:Closing down clientserver connection
+INFO:py4j.clientserver:Closing down clientserver connection
+INFO:py4j.clientserver:Closing down clientserver connection
+INFO:root:No healing action required
+INFO:py4j.clientserver:Closing down clientserver connection
+INFO:py4j.clientserver:Closing down clientserver connection
+INFO:py4j.clientserver:Closing down clientserver connection
+INFO:root:Model retrained due to severe drift
+INFO:py4j.clientserver:Closing down clientserver connection
+INFO:root:Threshold adjusted due to moderate drift
+INFO:root:No healing action required
+INFO:root:No healing action required
+INFO:root:Model retrained due to severe drift
+INFO:root:Threshold adjusted due to moderate drift
+INFO:root:Threshold adjusted due to moderate drift
+INFO:root:Model retrained due to severe drift
+INFO:root:No healing action required
+INFO:root:Threshold adjusted due to moderate drift
+INFO:root:Threshold adjusted due to moderate drift
+INFO:py4j.clientserver:Closing down clientserver connection

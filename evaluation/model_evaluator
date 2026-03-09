@@ -1,0 +1,71 @@
+# evaluation/model_evaluator.py
+
+import joblib
+import csv
+import os
+from sklearn.metrics import accuracy_score
+
+
+LOG_FILE = "logs/model_performance.csv"
+
+
+def evaluate_model(model, X_val, y_val):
+    """
+    Evaluate model accuracy.
+    """
+
+    predictions = model.predict(X_val)
+
+    accuracy = accuracy_score(y_val, predictions)
+
+    return accuracy
+
+
+def compare_models(old_model, new_model, X_val, y_val, batch_id=0):
+    """
+    Compare old vs new model and return the better one.
+    """
+
+    old_acc = evaluate_model(old_model, X_val, y_val)
+    new_acc = evaluate_model(new_model, X_val, y_val)
+
+    print(f"Old Model Accuracy: {old_acc}")
+    print(f"New Model Accuracy: {new_acc}")
+
+    if new_acc >= old_acc:
+        selected_model = "new_model"
+        best_model = new_model
+    else:
+        selected_model = "old_model"
+        best_model = old_model
+
+    save_metrics(batch_id, old_acc, new_acc, selected_model)
+
+    return best_model
+
+
+def save_metrics(batch_id, old_acc, new_acc, selected_model):
+    """
+    Save performance metrics to CSV log.
+    """
+
+    file_exists = os.path.exists(LOG_FILE)
+
+    with open(LOG_FILE, "a", newline="") as f:
+
+        writer = csv.writer(f)
+
+        if not file_exists:
+            writer.writerow([
+                "batch_id",
+                "old_accuracy",
+                "new_accuracy",
+                "selected_model"
+            ])
+
+        writer.writerow([
+            batch_id,
+            old_acc,
+            new_acc,
+            selected_model
+        ])
